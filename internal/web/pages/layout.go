@@ -45,7 +45,7 @@ func Layout(title, currentPath string, refreshSeconds int, analyticsConfig Analy
 			html.Meta(g.Attr("name", "viewport"), g.Attr("content", "width=device-width, initial-scale=1")),
 			g.If(refreshSeconds > 0, html.Meta(g.Attr("http-equiv", "refresh"), g.Attr("content", fmt.Sprintf("%d", refreshSeconds)))),
 			html.Link(g.Attr("rel", "icon"), g.Attr("type", "image/svg+xml"), g.Attr("href", "/static/favicon.svg")),
-			html.Link(g.Attr("rel", "stylesheet"), g.Attr("href", "https://cdn.jsdelivr.net/npm/simpledotcss@2.3.7/simple.min.css")),
+			html.Link(g.Attr("rel", "stylesheet"), g.Attr("href", "https://cdn.jsdelivr.net/npm/simpledotcss@2.3.10/simple.min.css")),
 			html.Link(g.Attr("rel", "stylesheet"), g.Attr("href", "/static/app.css")),
 			html.Script(g.Attr("src", "https://cdn.jsdelivr.net/npm/chart.js@4.6.1/dist/chart.umd.min.js")),
 			html.Script(
